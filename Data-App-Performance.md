@@ -1,5 +1,3 @@
-# Data App Performance
-
 My hypothesis is that
 
 *The different architectures of Dash, Panel and Streamlit makes a difference if you want to create snappy applications.*
